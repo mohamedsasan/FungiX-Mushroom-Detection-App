@@ -1,0 +1,72 @@
+
+# Node.js dependencies
+node_modules/
+backend/node_modules/
+
+# Expo
+.expo/
+dist/
+web-build/
+expo-env.d.ts
+
+# Native generated folders
+.kotlin/
+ios/
+android/
+
+# Python environments
+.venv/
+.venv312/
+.venv_tf/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*serviceAccountKey*.json
+firebase-adminsdk*.json
+
+# Certificates and private keys
+*.pem
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+
+# Debug and temporary files
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+*.log
+*.tmp
+*.temp
+
+# Operating system and editor files
+.DS_Store
+Thumbs.db
+.idea/
+*.tsbuildinfo
+
+# Firebase Admin secret
+backend/serviceAccountKey.json
+
+# Unused / backup model files
+backend/models/ViT_Small_pretrained_backbone.pth
+backend/models/ViT_Small_transfer_classifier.joblib
+backend/models/clip_gate/model.safetensors
+
+# Temporary files
+backend/clip_gate.zip
+backend/main_before_*.py
+backend/main_old_backup.py
+backend/morphological-features.txt
+backend/models/clip_gate.zip
